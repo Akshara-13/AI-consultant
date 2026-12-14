@@ -1,0 +1,36 @@
+.nav-container{
+    height: 10vh;
+    width:100vw;
+    background-color: rgb(245, 241, 241);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 2vw;
+    padding-right: 2vw;
+}
+.nav-heading{
+    font-size: 120%;
+    font-family:"Open Sans";
+    font-weight: bold;
+}
+.nav-paragraph{
+    font-size: 100%;
+    font-family: 'roboto';
+    font-weight: 400;
+}
+@media screen and (min-width:768px) and (max-width:991px){
+.nav-heading{
+    font-size: 140%;
+}
+.nav-paragraph{
+    font-size: 120%;
+}
+}
+@media screen and (min-width:992px) and (max-width:1199px){
+    .nav-heading{
+        font-size: 200%;
+    }
+    .nav-paragraph{
+    font-size: 180%;
+}
+}
